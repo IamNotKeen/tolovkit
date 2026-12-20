@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="How tolovkit works: the customer pays in Payme or Click, the provider calls your server, tolovkit checks and records the transaction and calls your on_paid">
+  <defs>
+    <style>.t{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}</style>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#9AA1A8"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="360" rx="20" fill="#F7F8F6" stroke="#E4E7EA"/>
+
+  <!-- 1 customer -->
+  <g transform="translate(40 92)">
+    <rect width="230" height="176" rx="16" fill="#FFFFFF" stroke="#E1E4E8"/>
+    <text class="t" x="20" y="38" font-size="13" fill="#8A929B">1. Customer</text>
+    <text class="t" x="20" y="68" font-size="20" font-weight="700" fill="#15171A">Taps “Pay”</text>
+    <text class="t" x="20" y="96" font-size="14" fill="#4B535C">in your bot or site,</text>
+    <text class="t" x="20" y="116" font-size="14" fill="#4B535C">pays with Uzcard or Humo</text>
+    <rect x="20" y="134" width="88" height="26" rx="8" fill="#F2F4F5"/>
+    <text class="t" x="64" y="152" font-size="13" fill="#15171A" text-anchor="middle">checkout_url</text>
+  </g>
+  <line x1="276" y1="180" x2="326" y2="180" stroke="#9AA1A8" stroke-width="2" marker-end="url(#a)"/>
+
+  <!-- 2 provider -->
+  <g transform="translate(332 92)">
+    <rect width="230" height="176" rx="16" fill="#FFFFFF" stroke="#E1E4E8"/>
+    <text class="t" x="20" y="38" font-size="13" fill="#8A929B">2. Payme or Click</text>
+    <text class="t" x="20" y="68" font-size="20" font-weight="700" fill="#15171A">Calls your server</text>
+    <text class="t" x="20" y="96" font-size="14" fill="#4B535C">Payme: JSON-RPC, 6 methods</text>
+    <text class="t" x="20" y="116" font-size="14" fill="#4B535C">Click: Prepare, Complete</text>
+    <text class="t" x="20" y="152" font-size="13" fill="#8A929B">and retries on any error</text>
+  </g>
+  <line x1="568" y1="180" x2="618" y2="180" stroke="#9AA1A8" stroke-width="2" marker-end="url(#a)"/>
+
+  <!-- 3 tolovkit -->
+  <g transform="translate(624 60)">
+    <rect width="260" height="240" rx="16" fill="#15171A"/>
+    <text class="t" x="22" y="40" font-size="13" fill="#9AA1A8">3. tolovkit</text>
+    <text class="t" x="22" y="72" font-size="22" font-weight="800" fill="#FFFFFF">Checks and records</text>
+    <g class="t" font-size="14" fill="#E6E8EA">
+      <circle cx="30" cy="104" r="4" fill="#FF8A1F"/><text x="44" y="109">auth and MD5 signature</text>
+      <circle cx="30" cy="132" r="4" fill="#FF8A1F"/><text x="44" y="137">order exists, amount matches</text>
+      <circle cx="30" cy="160" r="4" fill="#FF8A1F"/><text x="44" y="165">same answer on every retry</text>
+      <circle cx="30" cy="188" r="4" fill="#FF8A1F"/><text x="44" y="193">12-hour timeout, refunds</text>
+    </g>
+    <text class="t" x="22" y="222" font-size="13" fill="#9AA1A8">SQLiteStore or your database</text>
+  </g>
+  <line x1="890" y1="180" x2="940" y2="180" stroke="#FF8A1F" stroke-width="2.5" marker-end="url(#a)"/>
+
+  <!-- 4 your code -->
+  <g transform="translate(946 92)">
+    <rect width="214" height="176" rx="16" fill="#FFFFFF" stroke="#FF8A1F" stroke-width="2"/>
+    <text class="t" x="20" y="38" font-size="13" fill="#8A929B">4. Your code</text>
+    <text class="t" x="20" y="68" font-size="20" font-weight="700" fill="#15171A">on_paid()</text>
+    <text class="t" x="20" y="96" font-size="14" fill="#4B535C">called when money is in:</text>
+    <text class="t" x="20" y="116" font-size="14" fill="#4B535C">mark paid, notify the</text>
+    <text class="t" x="20" y="136" font-size="14" fill="#4B535C">owner, ship the order</text>
+  </g>
+</svg>
