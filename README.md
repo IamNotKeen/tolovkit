@@ -3,6 +3,7 @@
 **Click and Payme payments for Python.** Async, typed, no required dependencies, with ready adapters for FastAPI and aiogram.
 
 [![CI](https://github.com/IamNotKeen/tolovkit/actions/workflows/ci.yml/badge.svg)](https://github.com/IamNotKeen/tolovkit/actions/workflows/ci.yml)
+[![PyPI](https://img.shields.io/pypi/v/tolovkit?color=15171A)](https://pypi.org/project/tolovkit/)
 ![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-15171A)
 ![License](https://img.shields.io/badge/license-MIT-15171A)
 ![Typed](https://img.shields.io/badge/typing-typed-15171A)
